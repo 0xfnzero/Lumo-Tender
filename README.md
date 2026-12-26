@@ -6,7 +6,7 @@
 
 从招标 PDF 定位原文，让 AI 整理响应矩阵，按题回填 Word 或 Excel 模板。递交后按采购方和月份复盘中标率，查看哪些失标原因反复出现。
 
-[Website](https://tender.lumoai.work/en) · [中文官网](https://tender.lumoai.work/zh) · [Releases](https://github.com/0xfnzero/Lumo-Tender/releases) · [Telegram](https://t.me/open_fnzero) · [Discord](https://discord.gg/jgQagg72ws)
+[Website](https://tender.lumoai.work/en) · [中文官网](https://tender.lumoai.work/zh) · [Releases](https://github.com/0xfnzero/Lumo-Business/releases) · [Telegram](https://t.me/open_fnzero) · [Discord](https://discord.gg/jgQagg72ws)
 
 </div>
 
@@ -18,6 +18,12 @@
 - **Word and Excel forms** — Assign questions and deadlines. Search approved text, compare repeated clauses in context and adjust the exact excerpt. A teammate reviews assigned answers before export. Keep formulas and existing answers intact.
 
 ## Desktop downloads
+
+This workflow is included in Lumo Business. [**Lumo Business · v0.1.0-beta.1 · Mac Apple Silicon · 657 MB**](https://github.com/0xfnzero/Lumo-Business/releases/download/v0.1.0-beta.1/Lumo-Business-v0.1.0-beta.1-mac-arm64.zip)
+
+Preview build, ad-hoc signed and not notarized by Apple. macOS may block installation.
+
+SHA-256 · `f2a14a123bb10ae0cef3af6d5133f0a3c4331343a9666cf758908d32fca4fdd1`
 
 Check the [download section](https://tender.lumoai.work/en#download) for available builds and platform support. Only use the named installer assets in an official release. GitHub’s automatic ZIP and TAR archives contain documentation only.
 
@@ -31,6 +37,10 @@ Open the app and authorize it in the system browser at [Lumo Account](https://au
 - **原模板回填** — 按题指定负责人和期限。查找审批正文里的重复条款，对照前后文调整选段。按人导出带原表位置的待填清单。分派题目经另一位成员复核后才能导出副本，保留公式和已有答案。
 
 ## 下载与登录
+
+本功能已整合进 Lumo Business。[**Lumo Business · v0.1.0-beta.1 · Mac Apple Silicon · 657 MB**](https://github.com/0xfnzero/Lumo-Business/releases/download/v0.1.0-beta.1/Lumo-Business-v0.1.0-beta.1-mac-arm64.zip)
+
+下载后解压并拖入「应用程序」。测试包采用临时签名，未经 Apple 公证，macOS 可能阻止打开。
 
 请在[桌面下载区](https://tender.lumoai.work/zh#download)查看可用版本与系统要求。安装时请选择发布页中明确标注平台的安装包。GitHub 自动生成的 ZIP 和 TAR 归档只包含说明文档。
 
